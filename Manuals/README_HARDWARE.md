@@ -129,59 +129,59 @@ Worth checking out for upgrades.
 
 Mainboard
 -
-| symbol | label | pin | function | type | pins | remarks |  
-| ------ | ----- | --- | -------- | ---- | ---- | ------- |  
+| symbol | label | pin | function | type | pinout | remarks |  
+| ------ | ----- | --- | -------- | ---- | ------ | ------- |  
 | `J7/J8` |  |  | USB | JST-PH 2.00mm 4pin | 1. 5V<br>2. D-<br>3. D+<br>4. GND | Generic USB connector |  
 | `J9/J10` |  |  | USB | JST-PH 2.00mm 4pin | 1. 5V<br>2. D-<br>3. D+<br>4. GND | Generic USB connector |  
-| `J38?` | `LED` |  | ? Static LED lighting | JST-XH 2.54 2pin | 1. -<br> 2. + (24V) |  | 
-| `J39` | `FAN` |  | Fan | JST B02P-NV | 1. + (24V)<br>2. - | NCEPOWER NCEP40P80K P-MOSFET, circuitry missing protective diode |  
-| `J43?` | `FAN2` |  | Fan 2 | JST-XH 2.54 2pin | 1. -<br> 2. + (24V) |  |  
-| `J44?` | `FAN1` |  | Fan 1 | JST-XH 2.54 2pin | 1. -<br> 2. + (24V) |  |  
+| `J38?` | `LED` | PB0 | ? Static LED lighting | JST-XH 2.54 2pin | 1. -<br> 2. + (24V) |  | 
+| `J39` | `FAN` | PB1 | Fan | JST B02P-NV | 1. + (24V)<br>2. - | NCEPOWER NCEP40P80K P-MOSFET, circuitry missing protective diode |  
+| `J43?` | `FAN2` | PC0 | Fan 2 | JST-XH 2.54 2pin | 1. -<br> 2. + (24V) |  |  
+| `J44?` | `FAN1` | PA0 | Fan 1 | JST-XH 2.54 2pin | 1. -<br> 2. + (24V) |  |  
 | `J53` | `ADC-HEAT` | PC5 | Chamber temperature | JST-XH 2.54 2pin | 1. GND<br>2. ADC |  |  
-| `J55` |  |  | USB - LiDAR | JST-PH 2.00mm 4pin | 1. 5V<br>2. D-<br>3. D+<br>4. GND | Generic USB connector |  
+| `J55` |  |  | USB | JST-PH 2.00mm 4pin | 1. 5V<br>2. D-<br>3. D+<br>4. GND | Generic USB connector |  
 
 Bed
 -
-| symbol | label | pin | function | type | pins | remarks |  
-| ------ | ----- | --- | -------- | ---- | ---- | ------- |  
+| symbol | label | pin | function | type | pinout | remarks |  
+| ------ | ----- | --- | -------- | ---- | ------ | ------- |  
 
 
 Nozzle
 -
-| symbol | label | pin | function | type | pins | remarks |  
-| ------ | ----- | --- | -------- | ---- | ---- | ------- |  
-| ? | ? | PA10 | input | Molex PicoBlade 3pin | 1. V<br>2. G<br>3. S |  
+| symbol | label | pin | function | type | pinout | remarks |  
+| ------ | ----- | --- | -------- | ---- | ------ | ------- |  
+| ? | ? | PA1 | Switch | Molex PicoBlade 3pin | 1. V<br>2. G<br>3. S |  
 
 ### Unsoldered
 
 Mainboard
 -
-| symbol | label | pin | function | type | pins | remarks |  
+| symbol | label | pin | function | type | pinout | remarks |  
 | ------ | ----- | --- | -------- | ---- | ---- | ------- |  
-| `J1` |  | Serial | Header 2.54mm 3pin | 1. GND<br>2. RX<br>3. TX |  Could be 5V tolerant
-| `J5` |  | USB | JST-PH 2.00mm 4pin | 1. 5V<br>2. D-<br>3. D+<br>4. GND | microUSB breakout |  
-| `J26` | `TOUCH` | BLTouch | Molex PicoBlade 5pin | 1. OUT<br>2. GND<br>3. IN<br>4. 5V<br>5. GND |  |  
-| `J30` | `E` | Extruder | JST-XH 2.54 4pin | Unviable. Missing driver circuitry |  
-| `J35` | `Y-` | Y Limit Switch | JST-PH 2.00mm 3pin | 1. V<br>2. G<br>3. S |  |  
-| `J45` |  | Ethernet |  |  | Unviable. Missing driver circuitry |  
-| `J48` |  | ? SPI0 | JST-PH 2.00mm 6pin | 1. 3V3<br>2. MISO<br>3. MOSI<br>4. CLK<br>5. CS<br>6. GND | No filter circuit, no kernel module loaded for SPI |  
-| `J49` |  | ? SPI1 | JST-PH 2.00mm 6pin | 1. 3V3<br>2. MISO<br>3. MOSI<br>4. CLK<br>5. CS1<br>6. GND | No filter circuit, no kernel module loaded for SPI |  
-| `J52` | `HEAT` | ? Heated chamber | ? 3.96/4mm pitch | 1. + (24V)<br>2. - | NCEPOWER NCEP40P80K P-MOSFET, circuitry missing protective diode. Probably the same as for bed: SS54 SMA/SOD128 (40V, 5A)|  
-| `J56` | `OPEN1` | ? Switch | JST-PH 2.00mm 3pin  | 1. V<br>2. G<br>3. S | Missing components |  
-| `J57` | `OPEN2` | ? Switch | JST-PH 2.00mm 3pin | 1. V<br>2. G<br>3. S | Missing components |  
-| `J58` | `RESERVE` | ? Switch | JST-PH 2.00mm 3pin | 1. V<br>2. G<br>3. S | Missing components |  
-| `J59` | `RS485` | RS485 interface | JST-XH 2.54 3pin | 1. A<br>2. B<br>3. GND | Transceiver circuitry missing |  
-| `J60` | `AC_BED` | ? | JST-PH 2.00mm 4pin | 1. 5V<br>2. GND<br>3. CTR<br>4. STANDBY |  |  
-| `J61?` | `LASER` | Laser | JST-XH 2.54 3pin | 1. 24V<br>2. GND<br>3. LASER |  
-| `SPK` |  | Speaker | JST-XH 1.25 2pin | 1. SPKP<br>2. SPKN |  |  
-| `M1` |  | Mic | D6mm, 2mm pitch | 1. MICN<br>2. MICP |  |  
+| `J1` |  |  |  Serial | Header 2.54mm 3pin | 1. GND<br>2. RX<br>3. TX | 3.3V |  
+| `J5` |  |  | USB | JST-PH 2.00mm 4pin | 1. 5V<br>2. D-<br>3. D+<br>4. GND | microUSB breakout |  
+| `J26` | `TOUCH` | 1. PC14<br>3. PC13 | BLTouch | Molex PicoBlade 5pin | 1. OUT<br>2. GND<br>3. IN<br>4. 5V<br>5. GND | BLTouch probe, requires restoring klipper script |  
+| `J30` | `E` |  | Extruder | JST-XH 2.54 4pin | Unviable. Missing driver circuitry |  
+| `J35` | `Y-` | ? | Y Limit Switch | JST-PH 2.00mm 3pin | 1. V<br>2. G<br>3. S | Missing components |  
+| `J45` |  |  | Ethernet |  |  | Unviable. Missing driver circuitry |  
+| `J48` |  |  | ? SPI0 | JST-PH 2.00mm 6pin | 1. 3V3<br>2. MISO<br>3. MOSI<br>4. CLK<br>5. CS<br>6. GND | Missing components, no kernel module available |  
+| `J49` |  |  | ? SPI1 | JST-PH 2.00mm 6pin | 1. 3V3<br>2. MISO<br>3. MOSI<br>4. CLK<br>5. CS1<br>6. GND | Missing components, no kernel module available |  
+| `J52` | `HEAT` | PC7 | Nozzle power | ? 3.96/4mm pitch | 1. + (24V)<br>2. - | Disabling this will literally power off the toolhead. No diode by design. Added SS54 SMA. |  
+| `J56` | `OPEN1` |  | ? Switch | JST-PH 2.00mm 3pin  | 1. V<br>2. G<br>3. S | Missing components |  
+| `J57` | `OPEN2` |  | ? Switch | JST-PH 2.00mm 3pin | 1. V<br>2. G<br>3. S | Missing components |  
+| `J58` | `RESERVE` |  | ? Switch | JST-PH 2.00mm 3pin | 1. V<br>2. G<br>3. S | Missing components |  
+| `J59` | `RS485` |  | RS485 interface | JST-XH 2.54 3pin | 1. A<br>2. B<br>3. GND | Missing components, possibly no kernel module |  
+| `J60` | `AC_BED` | ? PC8 (CTR) / ? PC9 (STANDBY) | ? | JST-PH 2.00mm 4pin | 1. 5V<br>2. GND<br>3. CTR<br>4. STANDBY | Missing components |  
+| `J61?` | `LASER` |  | Laser | JST-XH 2.54 3pin | 1. 24V<br>2. GND<br>3. LASER | Missing components |  
+| `SPK` |  |  | Speaker | JST-XH 1.25 2pin | 1. SPKP<br>2. SPKN | Missing components |  
+| `M1` |  |  | Mic | D6mm, 2mm pitch | 1. MICN<br>2. MICP | Missing components |  
 
 Nozzle
 -
-| symbol | label | pin | function | type | pins | remarks |  
-| ------ | ----- | --- | -------- | ---- | ---- | ------- |  
+| symbol | label | pin | function | type | pinout | remarks |  
+| ------ | ----- | --- | -------- | ---- | ------ | ------- |  
 
 Bed
 -
-| symbol | label | pin | function | type | pins | remarks |  
-| ------ | ----- | --- | -------- | ---- | ---- | ------- |  
+| symbol | label | pin | function | type | pinout | remarks |  
+| ------ | ----- | --- | -------- | ---- | ------ | ------- |  
