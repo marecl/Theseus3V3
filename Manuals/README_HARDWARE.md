@@ -98,7 +98,7 @@ ISA: mips1, mips2, mips32r2
 
 #### MCU
 
-IC: GigaDevices GD32F303XE  
+IC: GigaDevices GD32F303XE LQFP64
 Clock: 120MHz  
 Crystal: 8MHz  
 Bootloader offset: ?  
@@ -106,11 +106,11 @@ Communication: USART ?
 
 #### Nozzle MCU
 
-IC: GigaDevices GD32F303XB  
+IC: GigaDevices GD32F303XB LQFP48
 Clock: 120MHz  
 Crystal: 8MHz  
 Bootloader offset: ?  
-Communication: USART ?  
+Communication: USART1 (Tx PA2/ Rx PA3)
 
 #### Leveling MCU
 
@@ -150,7 +150,8 @@ Nozzle
 -
 | symbol | label | pin | function | type | pinout | remarks |  
 | ------ | ----- | --- | -------- | ---- | ------ | ------- |  
-| ? | ? | PA1 | Switch | Molex PicoBlade 3pin | 1. V<br>2. G<br>3. S |  
+| J6 | `CAMERA` | N/A | Lidar | Molex PicoBlade 5pin | 1. 5V<br>2. GND<br>3. D-<br>4. D+<br>5. GND | USB routed to the main connector |  
+| J7 | `FILAMENT` | PA1 | Switch | Molex PicoBlade 3pin | 1. V<br>2. G<br>3. S | Filament runout detection |
 
 ### Unsoldered
 
@@ -180,8 +181,40 @@ Nozzle
 -
 | symbol | label | pin | function | type | pinout | remarks |  
 | ------ | ----- | --- | -------- | ---- | ------ | ------- |  
+| J1 | `YB` |  | ? | Molex PicoBlade 3pin | ? | Missing components |  
 
 Bed
 -
 | symbol | label | pin | function | type | pinout | remarks |  
 | ------ | ----- | --- | -------- | ---- | ------ | ------- |  
+
+### Nozzle connector
+
+Nozzle connector:
+```
+(from top)
+
+ 24V
+  |  N/D
+  |  |  Tx
+  |  |  |  GND
+  |  |  |  |  (J6) D-
+  |  |  |  |  |
+  2  4  6  8  10
++---------------+
+| o  o  o  o  o | 
+| O  o  o  o  o |
++---------------+
+  1  3  5  7  9
+  |  |  |  |  |
+  |  |  |  |  (J6) D+
+  |  |  |  5V
+  |  |  Rx
+  |  GND
+  24V
+
+
+MCU(16) PA2 (Tx) -> U7(11) TIN1 -> U7(14) TOUT1 -> Tx
+MCU(17) PA3 (Rx) <- U7(12) ROUT1 <- U7(13) RIN1 <- Rx
+
+```

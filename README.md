@@ -36,23 +36,26 @@ Directories are organized in the following way:
 * Primitives - Generalized Voron models
 * Pictures
 
-### Custom
-* LCD Case Rear
-* (WIP) Y Carriage Drill Guide
-
-### Modified
-* Rear Left Grill (power inlet with integrated filter)
-* (WIP) Front Middle Grill
-* (WIP) Y Bed Anchor
-
 ### Native
 * LCD Case Front
 * USB Port PCB
 * (WIP) Bed Frame
 
+### Modified
+* Rear Left Grill (power inlet with integrated filter)
+* (WIP) Front Middle Grill
+* (WIP) Y Bed Anchor
+* mini12864 Case Front
+* mini12864 Case Rear
+
+### Custom
+* LCD Case Rear
+* (WIP) Y Carriage Drill Guide
+
 ### Primitives
 * Grill Front (unmodified)
 * Grill Rear L/R - cleaned up side grill
+* mini12864 V3.0 (no sd)
 
 ### Rear Side Grill
 Cleaned up rear side grill.  
@@ -81,13 +84,17 @@ Includes partial slit for LCD cable and USB port.
 Front Side Grill adapted for stock display (with case).  
 Includes mounting extrusion and slit for LCD cable.
 
-### (WIP) LCD Case
+### LCD Case (stock)
 
 #### Front
 There's no front case, it's the entire display assembly. Though i made a mockup for development.
 
 #### (WIP) Rear
 Mounts LCD to the grills.
+
+### LCD Case (mini12864 V3.0)
+Front and rear, adapted for the 3.0 version.  
+**Buzzer and SD slot must be removed**.
 
 ### (WIP) Bed Drill Guide
 Stock E3V3 bed doesn't have enough meat to properly mount the anchor. Yet to level-up from brief look at it.
