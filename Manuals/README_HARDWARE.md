@@ -123,74 +123,78 @@ Communication: USART ?
 
 ## Unpopulated headers
 
-Worth checking out for upgrades.
+Worth checking out for upgrades.  
+Status:  
+  - ✅ - No substantial modifications
+  - ❓ - Requires more parts
+  - ❗️ - See notes
+  - ❌ - Unviable
 
 ### Unplugged
 
 Mainboard
 -
-| symbol | label | pin | function | type | pinout | remarks |  
-| ------ | ----- | --- | -------- | ---- | ------ | ------- |  
-| `J7/J8` |  |  | USB | JST-PH 2.00mm 4pin | 1. 5V<br>2. D-<br>3. D+<br>4. GND | Generic USB connector |  
-| `J9/J10` |  |  | USB | JST-PH 2.00mm 4pin | 1. 5V<br>2. D-<br>3. D+<br>4. GND | Generic USB connector |  
-| `J38?` | `LED` | PB0 | ? Static LED lighting | JST-XH 2.54 2pin | 1. -<br> 2. + (24V) |  | 
-| `J39` | `FAN` | PB1 | Fan | JST B02P-NV | 1. + (24V)<br>2. - | NCEPOWER NCEP40P80K P-MOSFET, circuitry missing protective diode |  
-| `J43?` | `FAN2` | PC0 | Fan 2 | JST-XH 2.54 2pin | 1. -<br> 2. + (24V) |  |  
-| `J44?` | `FAN1` | PA0 | Fan 1 | JST-XH 2.54 2pin | 1. -<br> 2. + (24V) |  |  
-| `J53` | `ADC-HEAT` | PC5 | Chamber temperature | JST-XH 2.54 2pin | 1. GND<br>2. ADC |  |  
-| `J55` |  |  | USB | JST-PH 2.00mm 4pin | 1. 5V<br>2. D-<br>3. D+<br>4. GND | Generic USB connector |  
+| status | symbol | label | pin | function | type | pinout | remarks |  
+| ------ | ------ | ----- | --- | -------- | ---- | ------ | ------- |  
+| ✅ | `J7/J8` |  |  | USB | JST-PH 2.00mm 4pin | 1. 5V<br>2. D-<br>3. D+<br>4. GND | Generic USB connector |  
+| ✅ | `J9/J10` |  |  | USB | JST-PH 2.00mm 4pin | 1. 5V<br>2. D-<br>3. D+<br>4. GND | Generic USB connector |  
+| ✅ | `J38?` | `LED` | PB0 | Static LED lighting | JST-XH 2.54 2pin | 1. -<br> 2. + (24V) |  | 
+| ✅ | `J39` | `FAN` | PB1 | Fan | JST B02P-NV | 1. + (24V)<br>2. - | NCEPOWER NCEP40P80K P-MOSFET |  
+| ✅ | `J43?` | `FAN2` | PC0 | Fan 2 | JST-XH 2.54 2pin | 1. -<br> 2. + (24V) |  |  
+| ✅ | `J44?` | `FAN1` | PA0 | Fan 1 | JST-XH 2.54 2pin | 1. -<br> 2. + (24V) |  |  
+| ✅ | `J53` | `ADC-HEAT` | PC5 | Chamber temperature | JST-XH 2.54 2pin | 1. GND<br>2. ADC |  |  
+| ✅ | `J55` |  |  | USB | JST-PH 2.00mm 4pin | 1. 5V<br>2. D-<br>3. D+<br>4. GND | Generic USB connector |  
 
 Bed
 -
-| symbol | label | pin | function | type | pinout | remarks |  
-| ------ | ----- | --- | -------- | ---- | ------ | ------- |  
+| status | symbol | label | pin | function | type | pinout | remarks |  
+| ------ | ------ | ----- | --- | -------- | ---- | ------ | ------- |  
 
 
 Nozzle
 -
-| symbol | label | pin | function | type | pinout | remarks |  
-| ------ | ----- | --- | -------- | ---- | ------ | ------- |  
-| J6 | `CAMERA` | N/A | Lidar | Molex PicoBlade 5pin | 1. 5V<br>2. GND<br>3. D-<br>4. D+<br>5. GND | USB routed to the main connector |  
-| J7 | `FILAMENT` | PA1 | Switch | Molex PicoBlade 3pin | 1. V<br>2. G<br>3. S | Filament runout detection |
+| status | symbol | label | pin | function | type | pinout | remarks |  
+| ------ | ------ | ----- | --- | -------- | ---- | ------ | ------- |  
+| ❓ | J6 | `CAMERA` | N/A | Lidar | Molex PicoBlade 5pin | 1. 5V<br>2. GND<br>3. D-<br>4. D+<br>5. GND | USB routed to the main connector |  
+| ✅ | J7 | `FILAMENT` | PA1 | Switch | Molex PicoBlade 3pin | 1. V<br>2. G<br>3. S | Filament runout detection |
 
 ### Unsoldered
 
 Mainboard
 -
-| symbol | label | pin | function | type | pinout | remarks |  
-| ------ | ----- | --- | -------- | ---- | ---- | ------- |  
-| `J1` |  |  |  Serial | Header 2.54mm 3pin | 1. GND<br>2. RX<br>3. TX | 3.3V |  
-| `J5` |  |  | USB | JST-PH 2.00mm 4pin | 1. 5V<br>2. D-<br>3. D+<br>4. GND | microUSB breakout |  
-| `J26` | `TOUCH` | 1. PC14<br>3. PC13 | BLTouch | Molex PicoBlade 5pin | 1. OUT<br>2. GND<br>3. IN<br>4. 5V<br>5. GND | BLTouch probe, requires restoring klipper script |  
-| `J30` | `E` |  | Extruder | JST-XH 2.54 4pin | Unviable. Missing driver circuitry |  
-| `J35` | `Y-` | ? | Y Limit Switch | JST-PH 2.00mm 3pin | 1. V<br>2. G<br>3. S | Missing components |  
-| `J45` |  |  | Ethernet |  |  | Unviable. Missing driver circuitry |  
-| `J48` |  |  | ? SPI0 | JST-PH 2.00mm 6pin | 1. 3V3<br>2. MISO<br>3. MOSI<br>4. CLK<br>5. CS<br>6. GND | Missing components, no kernel module available |  
-| `J49` |  |  | ? SPI1 | JST-PH 2.00mm 6pin | 1. 3V3<br>2. MISO<br>3. MOSI<br>4. CLK<br>5. CS1<br>6. GND | Missing components, no kernel module available |  
-| `J52` | `HEAT` | PC7 | Nozzle power | ? 3.96/4mm pitch | 1. + (24V)<br>2. - | Disabling this will literally power off the toolhead. No diode by design. Added SS54 SMA. |  
-| `J56` | `OPEN1` |  | ? Switch | JST-PH 2.00mm 3pin  | 1. V<br>2. G<br>3. S | Missing components |  
-| `J57` | `OPEN2` |  | ? Switch | JST-PH 2.00mm 3pin | 1. V<br>2. G<br>3. S | Missing components |  
-| `J58` | `RESERVE` |  | ? Switch | JST-PH 2.00mm 3pin | 1. V<br>2. G<br>3. S | Missing components |  
-| `J59` | `RS485` |  | RS485 interface | JST-XH 2.54 3pin | 1. A<br>2. B<br>3. GND | Missing components, possibly no kernel module |  
-| `J60` | `AC_BED` | ? PC8 (CTR) / ? PC9 (STANDBY) | ? | JST-PH 2.00mm 4pin | 1. 5V<br>2. GND<br>3. CTR<br>4. STANDBY | Missing components |  
-| `J61?` | `LASER` |  | Laser | JST-XH 2.54 3pin | 1. 24V<br>2. GND<br>3. LASER | Missing components |  
-| `SPK` |  |  | Speaker | JST-XH 1.25 2pin | 1. SPKP<br>2. SPKN | Missing components |  
-| `M1` |  |  | Mic | D6mm, 2mm pitch | 1. MICN<br>2. MICP | Missing components |  
+| status | symbol | label | pin | function | type | pinout | remarks |  
+| ------ | ------ | ----- | --- | -------- | ---- | ---- | ------- |  
+| ✅ | `J1` |  |  | Serial | Header 2.54mm 3pin | 1. GND<br>2. RX<br>3. TX | 115200 3.3V |  
+| ✅ | `J5` |  |  | USB | JST-PH 2.00mm 4pin | 1. 5V<br>2. D-<br>3. D+<br>4. GND | microUSB breakout |  
+| ✅ | `J26` | `TOUCH` | 1. PC14<br>3. PC13 | BLTouch | Molex PicoBlade 5pin | 1. OUT<br>2. GND<br>3. IN<br>4. 5V<br>5. GND | BLTouch probe, requires restoring klipper script |  
+| ❌ | `J30` | `E` |  | Extruder | JST-XH 2.54 4pin | Unviable. Missing driver circuitry |  
+| ❓ | `J35` | `Y-` | ? | Y Limit Switch | JST-PH 2.00mm 3pin | 1. V<br>2. G<br>3. S | Missing components |  
+| ❌ | `J45` |  |  | Ethernet |  |  | Unviable. Missing driver circuitry |  
+| ❌ | `J48` |  |  | ? SPI0 | JST-PH 2.00mm 6pin | 1. 3V3<br>2. MISO<br>3. MOSI<br>4. CLK<br>5. CS<br>6. GND | Missing components, no kernel module available |  
+| ❌ | `J49` |  |  | ? SPI1 | JST-PH 2.00mm 6pin | 1. 3V3<br>2. MISO<br>3. MOSI<br>4. CLK<br>5. CS1<br>6. GND | Missing components, no kernel module available |  
+| ❗️ | `J52` | `HEAT` | PC7 | Nozzle power | ? 3.96/4mm pitch | 1. + (24V)<br>2. - | Disabling this will literally power off the toolhead. No diode by design. Added SS54 SMA. |  
+| ❓ | `J56` | `OPEN1` |  | ? Switch | JST-PH 2.00mm 3pin  | 1. V<br>2. G<br>3. S | Missing components |  
+| ❓ | `J57` | `OPEN2` |  | ? Switch | JST-PH 2.00mm 3pin | 1. V<br>2. G<br>3. S | Missing components |  
+| ❓ | `J58` | `RESERVE` |  | ? Switch | JST-PH 2.00mm 3pin | 1. V<br>2. G<br>3. S | Missing components |  
+| ❌ | `J59` | `RS485` |  | RS485 interface | JST-XH 2.54 3pin | 1. A<br>2. B<br>3. GND | Missing components, possibly no kernel module |  
+| ❓ | `J60` | `AC_BED` | ? PC8 (CTR) / ? PC9 (STANDBY) | ? | JST-PH 2.00mm 4pin | 1. 5V<br>2. GND<br>3. CTR<br>4. STANDBY | Missing components |  
+| ❌ | `J61?` | `LASER` |  | Laser | JST-XH 2.54 3pin | 1. 24V<br>2. GND<br>3. LASER | Missing components |  
+| ❌ | `SPK` |  |  | Speaker | JST-XH 1.25 2pin | 1. SPKP<br>2. SPKN | Missing components |  
+| ❌ | `M1` |  |  | Mic | D6mm, 2mm pitch | 1. MICN<br>2. MICP | Missing components |  
 
 Nozzle
 -
-| symbol | label | pin | function | type | pinout | remarks |  
-| ------ | ----- | --- | -------- | ---- | ------ | ------- |  
-| J1 | `YB` |  | ? | Molex PicoBlade 3pin | ? | Missing components |  
+| status | symbol | label | pin | function | type | pinout | remarks |  
+| ------ | ------ | ----- | --- | -------- | ---- | ------ | ------- |  
+| ❌ | J1 | `YB` |  | ? | Molex PicoBlade 3pin | ? | Missing components |  
 
 Bed
 -
-| symbol | label | pin | function | type | pinout | remarks |  
-| ------ | ----- | --- | -------- | ---- | ------ | ------- |  
+| status | symbol | label | pin | function | type | pinout | remarks |  
+| ------ | ------ | ----- | --- | -------- | ---- | ------ | ------- |  
 
 ### Nozzle connector
 
-Nozzle connector:
 ```
 (from top)
 
@@ -213,8 +217,6 @@ Nozzle connector:
   |  GND
   24V
 
-
 MCU(16) PA2 (Tx) -> U7(11) TIN1 -> U7(14) TOUT1 -> Tx
 MCU(17) PA3 (Rx) <- U7(12) ROUT1 <- U7(13) RIN1 <- Rx
-
 ```
