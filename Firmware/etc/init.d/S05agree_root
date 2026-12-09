@@ -1,0 +1,15 @@
+#!/bin/sh
+#
+# Make sure we have agreed to root. This is a prerooted firmware image, after all.
+# -destinal
+# https://github.com/psycho-neon/creality_ender3_v3_firmwares/blob/main/etc/init.d/S05agree_root
+case "$1" in
+    start)
+        /bin/touch /usr/data/creality/userdata/user_agree_root
+        ;;
+    *)
+        echo "Usage: $0 {start}"
+        exit 1
+esac
+
+exit $?

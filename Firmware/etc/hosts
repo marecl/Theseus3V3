@@ -1,0 +1,50 @@
+### Stock
+127.0.0.1       localhost
+127.0.1.1       creality
+
+### Referenced by *-server applications
+0.0.0.0   creality.com
+0.0.0.0   creality.cn
+0.0.0.0   crealitycloud.com
+0.0.0.0   crealitycloud.cn
+0.0.0.0   api.crealitycloud.com
+0.0.0.0   api.crealitycloud.cn
+0.0.0.0   mqtt.crealitycloud.com
+0.0.0.0   mqtt.crealitycloud.cn
+0.0.0.0   admin-pre.crealitycloud.com
+0.0.0.0   admin-pre.crealitycloud.cn
+0.0.0.0   api-dev.crealitycloud.com
+0.0.0.0   api-dev.crealitycloud.cn
+0.0.0.0   pre-tb-iot.crealitycloud.com
+0.0.0.0   pre-tb-iot.crealitycloud.cn
+0.0.0.0   aliyuncs.com
+0.0.0.0   oss-cn-hangzhou.aliyuncs.com
+0.0.0.0   oss-us-east-1.aliyuncs.com
+0.0.0.0   120.55.101.240
+0.0.0.0   120.27.143.31
+0.0.0.0   47.114.48.45    # Persistent connection
+0.0.0.0   172.29.99.188   # Port 1883, 4020
+0.0.0.0   172.23.89.142   # Port 9999
+0.0.0.0   172.23.88.143
+0.0.0.0   172.23.88.14    # One above is not NULL-terminated so might be invalid
+0.0.0.0   172.23.88.1     # One above is not NULL-terminated so might be invalid
+# No idea what this is, part of Alibaba Cloud
+0.0.0.0   c-smart.cxswyjy.com
+0.0.0.0   c-smart-cn-local.cxswyjy.com
+0.0.0.0   csai.cxswyjy.com
+# Referenced by web ui
+0.0.0.0   at.alicdn.com
+
+### Public IP lookup services
+0.0.0.0   icanhazip.com
+0.0.0.0   ipinfo.io
+0.0.0.0   ifconfig.me
+0.0.0.0   ipify.org
+0.0.0.0   api.ipify.org
+0.0.0.0   ipecho.net
+0.0.0.0   ident.me
+0.0.0.0   ip.42.pl
+
+### Others
+# Repo for Katapult. Waybackmachine shows 404 ever since Dec 2022
+0.0.0.0   arksine.github.io

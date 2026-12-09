@@ -24,18 +24,23 @@ A word of comfort: if you brick your printer, you can easily unbrick it with [th
 
 This *should* work on firmware `1.2.3.28`.
 
-## (WIP) Performance
+## Performance
 This guide will lead to disabling **a lot of** services. While the CPU isn't the worst for the usecase, freeing up some extra resources will sure help.  
 
-The rest is to be measured correctly.
+Preliminary results:
 
-Preliminary results after 30min of idle:
+| what  |     before     |     after    |
+|-------|----------------|--------------|
+|tasks  |        30 (52) |           26 |
+|CPU avg| 0.43 0.43 0.25 | 0.9 0.14 0.9 |
+|memory |          54.1M |          59M |
 
-| what  | before |     after    |
-|-------|--------|--------------|
-|tasks  |        |           26 |
-|CPU avg|        | 0.9 0.14 0.9 |
-|memory |     76 |           59 |
+Testing conditions:  
+1. Freshly "unbricked"
+2. `debugmode_JumpSelftest` on the pendrive
+3. Root shell via serial console
+4. No internet connection
+5. Approximately 15 minutes of idling
 
 ## Cut away the bloat
 
@@ -92,7 +97,7 @@ Startup is triggered by any server via `/usr/bin/report.sh`.
 I don't know if moving `report.sh` will break the system, but renaming the binary sure won't.  
 
 ```
-# mv /usr/bin/report.sh /usr/bin/report.sh.old
+mv /usr/bin/report.sh /usr/bin/report.sh.old
 mv /usr/bin/log_main /usr/bin/log_main.old
 killall log_main
 ```
@@ -178,10 +183,10 @@ strings device_manager | grep -Eo ".{0,10}([0-9]{1,3}[\.]){3}[0-9]{1,3}.{0,50}"
 Theoretically unnecessary, but I don't like the idea of having a kernel module not related to the printer.
 
 ```
-mv libalibabacloud-oss-cpp-sdk.so libalibabacloud-oss-cpp-sdk.so.disabled
-mv libai_capture.so libai_capture.so.disabled
-mv libai_engine.so libai_engine.so.disabled
-mv libalibabacloud-oss-cpp-sdk.so libalibabacloud-oss-cpp-sdk.so.disabled
+mv /usr/liblibalibabacloud-oss-cpp-sdk.so /usr/lib/libalibabacloud-oss-cpp-sdk.so.disabled
+mv /usr/liblibai_capture.so /usr/lib/libai_capture.so.disabled
+mv /usr/liblibai_engine.so /usr/lib/libai_engine.so.disabled
+mv /usr/liblibalibabacloud-oss-cpp-sdk.so /usr/lib/libalibabacloud-oss-cpp-sdk.so.disabled
 ```
 
 ## Tweaks
