@@ -17,8 +17,8 @@ If you activated the root account then you already know everything, but I'll rei
 3. Works on my end,
 4. Information may be incomplete,
 5. Back up important files,
-5. **DON'T TRUST ME BLINDLY. I'M A STRANGER ON THE INTERNET**
-6. **DOUBLE CHECK WHAT I SAY WITH WHAT YOU SEE**
+6. **DON'T TRUST ME BLINDLY. I'M A STRANGER ON THE INTERNET**
+7. **DOUBLE CHECK WHAT I SAY WITH WHAT YOU SEE**
 
 A word of comfort: if you brick your printer, you can easily unbrick it with [this guide](https://wiki.creality.com/en/ender-series/3v3-3v3plus-unbrick-firmware-flashing).
 
@@ -29,11 +29,11 @@ This guide will lead to disabling **a lot of** services. While the CPU isn't the
 
 Preliminary results:
 
-| what  |     before     |     after    |
-|-------|----------------|--------------|
-|tasks  |        30 (52) |           26 |
-|CPU avg| 0.43 0.43 0.25 | 0.9 0.14 0.9 |
-|memory |          54.1M |          59M |
+| what  |     before     |      after     |
+|-------|----------------|----------------|
+|tasks  |        30 (52) |        23 (37) |
+|CPU avg| 0.43 0.43 0.25 | 0.22 0.14 0.09 |
+|memory |            54M |            47M |
 
 Testing conditions:  
 1. Freshly "unbricked"
@@ -41,6 +41,8 @@ Testing conditions:
 3. Root shell via serial console
 4. No internet connection
 5. Approximately 15 minutes of idling
+
+Exact values may be inaccurate due to issues with my hardware.<br>Though there is significant drop in idle usage and display responsivity.
 
 ## Cut away the bloat
 

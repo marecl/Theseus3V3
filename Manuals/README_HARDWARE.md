@@ -98,31 +98,11 @@ ISA: mips1, mips2, mips32r2
 
 #### MCU
 
-IC: GigaDevices GD32F303XE LQFP64
-Clock: 120MHz  
-Crystal: 8MHz  
-Bootloader offset: ?  
-Communication: USART1 (Tx `PA2`/ Rx `PA3`)  
-Poweron pins: `PC7`, `PB0`
-
-#### Nozzle MCU
-
-IC: GigaDevices GD32F303XB LQFP48
-Clock: 120MHz  
-Crystal: 8MHz  
-Bootloader offset: ?  
-Communication: USART1 (Tx `PA2`/ Rx `PA3`)  
-Poweron pins: `PB5`, `!PB6`, `!PB7`
-
-#### Leveling MCU
-
-IC: GigaDevices GD32F303XB  
-Clock: 120MHz  
-Crystal: 8MHz  
-Bootloader offset: ?  
-Communication: USART1 (Tx `PA2`/ Rx `PA3`)  
-Poweron pins: `none` 
-
+|    name    |      Model | Variant | Package |  Clock | Crystal | Memory |  Bootloader |         Communication |               Poweron pins |
+| :--------- | ---------: | ------: | ------: | -----: | ------: | -----: | ----------: | --------------------: | -------------------------: |
+|      `mcu` | GD32F303XE |    RET6 |  LQFP64 | 120MHz |    8MHz | 256+64 |      0x3000 | USART1<br>`PA2`/`PA3` |            `PC7` <br>`PB0` |
+|   `nozzle` | GD32F303XB |    CBT6 |  LQFP48 | 120MHz |    8MHz | 128+32 |      0x3000 | USART1<br>`PA2`/`PA3` | `PB5` <br>`!PB6` <br>`!PB7`|
+| `leveling` | GD32F303XB |    CBT6 |  LQFP48 | 120MHz |    8MHz | 128+32 |      0x3000 | USART1<br>`PA2`/`PA3` |                        N/A |
 
 ## Unpopulated headers
 
@@ -138,7 +118,7 @@ Status:
 Mainboard
 -
 | status | symbol | label | pin | function | type | pinout | remarks |  
-| ------ | ------ | ----- | --- | -------- | ---- | ------ | ------- |  
+| :----: | :----: | :---: | :-: | :------: | :--- | :----- | ------: |  
 | ✅ | `J7/J8` |  |  | USB | JST-PH 2.00mm 4pin | 1. 5V<br>2. D-<br>3. D+<br>4. GND | Generic USB connector |  
 | ✅ | `J9/J10` |  |  | USB | JST-PH 2.00mm 4pin | 1. 5V<br>2. D-<br>3. D+<br>4. GND | Generic USB connector |  
 | ✅ | `J38?` | `LED` | PB0 | Static LED lighting | JST-XH 2.54 2pin | 1. -<br> 2. + (24V) |  | 
@@ -151,13 +131,13 @@ Mainboard
 Bed
 -
 | status | symbol | label | pin | function | type | pinout | remarks |  
-| ------ | ------ | ----- | --- | -------- | ---- | ------ | ------- |  
+| :----: | :----: | :---: | :-: | :------: | :--- | :----- | ------: |  
 
 
 Nozzle
 -
 | status | symbol | label | pin | function | type | pinout | remarks |  
-| ------ | ------ | ----- | --- | -------- | ---- | ------ | ------- |  
+| :----: | :----: | :---: | :-: | :------: | :--- | :----- | ------: |  
 | ❓ | J6 | `CAMERA` | N/A | Lidar | Molex PicoBlade 5pin | 1. 5V<br>2. GND<br>3. D-<br>4. D+<br>5. GND | USB routed to the main connector |  
 | ✅ | J7 | `FILAMENT` | PA1 | Switch | Molex PicoBlade 3pin | 1. V<br>2. G<br>3. S | Filament runout detection |
 
@@ -166,7 +146,7 @@ Nozzle
 Mainboard
 -
 | status | symbol | label | pin | function | type | pinout | remarks |  
-| ------ | ------ | ----- | --- | -------- | ---- | ---- | ------- |  
+| :----: | :----: | :---: | :-: | :------: | :--- | :----- | ------: |  
 | ✅ | `J1` |  |  | Serial | Header 2.54mm 3pin | 1. GND<br>2. RX<br>3. TX | 115200 3.3V |  
 | ✅ | `J5` |  |  | USB | JST-PH 2.00mm 4pin | 1. 5V<br>2. D-<br>3. D+<br>4. GND | microUSB breakout |  
 | ✅ | `J26` | `TOUCH` | 1. PC14<br>3. PC13 | BLTouch | Molex PicoBlade 5pin | 1. OUT<br>2. GND<br>3. IN<br>4. 5V<br>5. GND | BLTouch probe, requires restoring klipper script |  
@@ -188,13 +168,13 @@ Mainboard
 Nozzle
 -
 | status | symbol | label | pin | function | type | pinout | remarks |  
-| ------ | ------ | ----- | --- | -------- | ---- | ------ | ------- |  
+| :----: | :----: | :---: | :-: | :------: | :--- | :----- | ------: |  
 | ❌ | J1 | `YB` |  | ? | Molex PicoBlade 3pin | ? | Missing components |  
 
 Bed
 -
 | status | symbol | label | pin | function | type | pinout | remarks |  
-| ------ | ------ | ----- | --- | -------- | ---- | ------ | ------- |  
+| :----: | :----: | :---: | :-: | :------: | :--- | :----- | ------: |  
 
 ### Nozzle connector
 

@@ -8,8 +8,8 @@ Set up system properly.
 2. Dropbear SSH v2019.78
 3. nginx 1.17.7
 4. python 3.8.2
-5. Moonraker (tbd)
-6. Fluidd (tbd)
+5. Moonraker 0.7.1
+6. Fluidd 1.27.0
 7. Klipper v0.11.0 (custom)  
 For tinkerers: Devices flashed with v0.12.0 should work. Didn't test that in depth yet.
 
