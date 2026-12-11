@@ -98,11 +98,11 @@ ISA: mips1, mips2, mips32r2
 
 #### MCU
 
-|    name    |      Model | Variant | Package |  Clock | Crystal | Memory |  Bootloader |         Communication |               Poweron pins |
-| :--------- | ---------: | ------: | ------: | -----: | ------: | -----: | ----------: | --------------------: | -------------------------: |
-|      `mcu` | GD32F303XE |    RET6 |  LQFP64 | 120MHz |    8MHz | 256+64 |      0x3000 | USART1<br>`PA2`/`PA3` |            `PC7` <br>`PB0` |
-|   `nozzle` | GD32F303XB |    CBT6 |  LQFP48 | 120MHz |    8MHz | 128+32 |      0x3000 | USART1<br>`PA2`/`PA3` | `PB5` <br>`!PB6` <br>`!PB7`|
-| `leveling` | GD32F303XB |    CBT6 |  LQFP48 | 120MHz |    8MHz | 128+32 |      0x3000 | USART1<br>`PA2`/`PA3` |                        N/A |
+|    name    |      Model | Variant | Package |  Clock | Crystal |     Memory |  Bootloader |         Communication |               Poweron pins |
+| :--------- | ---------: | ------: | ------: | -----: | ------: | ---------: | ----------: | --------------------: | -------------------------: |
+|      `mcu` | GD32F303XE |    RET6 |  LQFP64 | 120MHz |    8MHz | 256/256/64 |      0x3000 | USART1<br>`PA2`/`PA3` |            `PC7` <br>`PB0` |
+|   `nozzle` | GD32F303XB |    CBT6 |  LQFP48 | 120MHz |    8MHz |   128/0/32 |      0x3000 | USART1<br>`PA2`/`PA3` | `PB5` <br>`!PB6` <br>`!PB7`|
+| `leveling` | GD32F303XB |    CBT6 |  LQFP48 | 120MHz |    8MHz |   128/0/32 |      0x3000 | USART1<br>`PA2`/`PA3` |                        N/A |
 
 ## Unpopulated headers
 
