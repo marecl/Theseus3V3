@@ -47,6 +47,10 @@ Directories are organized in the following way:
 * (WIP) Y Bed Anchor
 * mini12864 Case Front
 * mini12864 Case Rear
+* (WIP) Horse Printhead
+    * (RC) Rear
+    * (RC) Front
+    * (WIP) Extruder
 
 ### Custom
 * LCD Case Rear
@@ -56,6 +60,18 @@ Directories are organized in the following way:
 * Grill Front (unmodified)
 * Grill Rear L/R - cleaned up side grill
 * mini12864 V3.0 (no sd)
+
+### Horse Toolhead
+Ain't exactly an unicorn but will do.  
+Extrusion axis is moved 2.75mm to the front to accomodate stock heatsink.  
+
+#### Hotend rear
+First draft.  
+Used hardware:
+1. 2x M3 DIN914 hexnut  
+2. 2x M3x12mm SHCS (a bit on a short side, 14mm would be ideal)
+
+#### Hotend front
 
 ### Rear Side Grill
 Cleaned up rear side grill.  
