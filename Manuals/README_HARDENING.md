@@ -30,6 +30,10 @@ If you activated the root account then you already know everything, but I'll rei
 5. **DON'T TRUST ME BLINDLY. I'M A STRANGER ON THE INTERNET**
 6. **DOUBLE CHECK WHAT I SAY WITH WHAT YOU SEE**
 
+## Randomized IDs
+MAC, serial and machine serial are randomized on first boot by `/etc/init.d/S01random_identifiers`.  
+This is not a full spoof, but good enough to throw off some services.  
+
 ## Separate users
 [create user for klipper, moonraker, creality apps]
 
