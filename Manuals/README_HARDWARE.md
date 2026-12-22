@@ -149,7 +149,7 @@ Mainboard
 | :----: | :----: | :---: | :-: | :------: | :--- | :----- | ------: |  
 | ✅ | `J1` |  |  | Serial | Header 2.54mm 3pin | 1. GND<br>2. RX<br>3. TX | 115200 3.3V |  
 | ✅ | `J5` |  |  | USB | JST-PH 2.00mm 4pin | 1. 5V<br>2. D-<br>3. D+<br>4. GND | microUSB breakout |  
-| ✅ | `J26` | `TOUCH` | 1. PC14<br>3. PC13 | BLTouch | Molex PicoBlade 5pin | 1. OUT<br>2. GND<br>3. IN<br>4. 5V<br>5. GND | BLTouch probe, requires restoring klipper script |  
+| ✅ | `J26` | `TOUCH` | 1. ^PC14 (white)<br>3. PC13 (yellow) | BLTouch | Molex PicoBlade 5pin | 1. OUT<br>2. GND<br>3. IN<br>4. 5V<br>5. GND | BLTouch probe, requires substantial Klipper modifications |  
 | ❌ | `J30` | `E` |  | Extruder | JST-XH 2.54 4pin | | Unviable. Missing driver circuitry |  
 | ❓ | `J35` | `Y-` | ? | Y Limit Switch | JST-PH 2.00mm 3pin | 1. V<br>2. G<br>3. S | Missing components |  
 | ❌ | `J45` |  |  | Ethernet |  |  | Unviable. Missing driver circuitry |  

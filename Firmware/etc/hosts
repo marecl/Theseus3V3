@@ -26,8 +26,6 @@
 0.0.0.0   172.29.99.188   # Port 1883, 4020
 0.0.0.0   172.23.89.142   # Port 9999
 0.0.0.0   172.23.88.143
-0.0.0.0   172.23.88.14    # One above is not NULL-terminated so might be invalid
-0.0.0.0   172.23.88.1     # One above is not NULL-terminated so might be invalid
 # No idea what this is, part of Alibaba Cloud
 0.0.0.0   c-smart.cxswyjy.com
 0.0.0.0   c-smart-cn-local.cxswyjy.com

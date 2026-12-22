@@ -1,18 +1,37 @@
 
-### First our mods
+### /etc mods
 mv -n /etc/init.d/S01hostname /etc/init.d/disabled.S01hostname
-cp etc/init.d/* /etc/init.d/
-
-### Block web access immediately
 mv -n /etc/hosts /etc/hosts.old
-cp etc/hosts /etc/hosts
+cp -rf etc/* /etc/
+
+### /usr/bin mods
+# Private mDNS service name
+mv -n /usr/bin/get_sn_mac.sh /usr/bin/get_sn_mac.sh.old
+cp -rf usr/bin/* /usr/bin/
 
 ### Disable bloat
 mv /usr/bin/app-server /usr/bin/app-server.old
+mv /usr/bin/aserver /usr/bin/aserver.old
+mv /usr/bin/burn-server /usr/bin/burn-server.old
 mv /usr/bin/audio-server /usr/bin/audio-server.old
 mv /usr/bin/Monitor /usr/bin/Monitor.old
 mv /usr/bin/upgrade-server /usr/bin/upgrade-server.old
 mv /usr/bin/web-server /usr/bin/web-server.old
+
+### Better file organization
+# Moved to "user" folder in case we create a bare-minimum user
+mkdir /usr/data/home
+mkdir /usr/data/home/user
+echo Moving klipper...
+mv /usr/share/klipper /usr/data/home/user/klipper
+mv /usr/share/klippy-env /usr/data/home/user/klippy-env
+echo Moving moonraker...
+mv /usr/share/moonraker /usr/data/home/user/moonraker
+mv /usr/share/moonraker-env /usr/data/home/user/moonraker-env
+ln -s /usr/data/home/user/klipper /usr/share/klipper
+ln -s /usr/data/home/user/klippy-env /usr/share/klippy-env
+ln -s /usr/data/home/user/moonraker /usr/share/moonraker
+ln -s /usr/data/home/user/moonraker-env /usr/share/moonraker-env
 
 ### Disable logging
 # mv /usr/bin/report.sh /usr/bin/report.sh.old
@@ -28,10 +47,10 @@ mv /etc/init.d/S70cx_ai_middleware /etc/init.d/disabled.S70cx_ai_middleware
 mv /etc/init.d/S45ifplugd /etc/init.d/disabled.S45ifplugd
 
 ### Disable unwanted kernel modules
-mv /usr/lib/libalibabacloud-oss-cpp-sdk.so /usr/lib/libalibabacloud-oss-cpp-sdk.so.disabled
-mv /usr/lib/libai_capture.so /usr/lib/libai_capture.so.disabled
-mv /usr/lib/libai_engine.so /usr/lib/libai_engine.so.disabled
-mv /usr/lib/libalibabacloud-oss-cpp-sdk.so /usr/lib/libalibabacloud-oss-cpp-sdk.so.disabled
+mv /usr/lib/libalibabacloud-oss-cpp-sdk.so /usr/lib/libalibabacloud-oss-cpp-sdk.so.old
+mv /usr/lib/libai_capture.so /usr/lib/libai_capture.so.old
+mv /usr/lib/libai_engine.so /usr/lib/libai_engine.so.old
+mv /usr/lib/libalibabacloud-oss-cpp-sdk.so /usr/lib/libalibabacloud-oss-cpp-sdk.so.old
 
 ### Add alias to ll and la
 grep -qxF "alias ll='ls -lp'" /etc/profile || echo "alias ll='ls -lp'" | tee -a /etc/profile
@@ -63,9 +82,6 @@ json_add_int upgrade_remind 0
 json_add_string host_name Theseus
 
 json_dump > $PATH_SYSTEM_CONFIG
-
-### Hostname
-echo "Theseus" > /etc/hostname
 
 ### End
 echo "Reboot for all changes to take effect!"
