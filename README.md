@@ -1,4 +1,4 @@
-# Voron Theseus 3 V3
+# Voron Theseus
 
 Modifications to accomodate Creality's Ender 3 V3 components.  
 
@@ -13,6 +13,9 @@ the Stealthburner Repository can be browsed by clicking [HERE](https://github.co
 The official release of the Voron Switchwire 3d printer.  You can find the BOM and any other relevant information at the [Voron Design]( http://vorondesign.com/voron_switchwire) website.
 
 ![Voron Logo](http://vorondesign.com/images/voron_design_logo.png)
+
+## Disclaimer
+Check `DISCLAIMER.md` for safety information.
 
 ## Software
 

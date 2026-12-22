@@ -16,19 +16,10 @@ For tinkerers: Devices flashed with v0.12.0 should work. Didn't test that in dep
 Outdated programs running as root while continuously connected to API server... Not looking good.
 
 ## Target structure
-Who which user what permissions
+Who which user what permissions.
 
 ## Disclaimer
-
-If you activated the root account then you already know everything, but I'll reiterate.
-
-1. You are liable for what you do with your machine,
-2. This guide is provided AS-IS,
-3. Works on my end,
-4. Information may be incomplete,
-5. Back up important files,
-5. **DON'T TRUST ME BLINDLY. I'M A STRANGER ON THE INTERNET**
-6. **DOUBLE CHECK WHAT I SAY WITH WHAT YOU SEE**
+Check `DISCLAIMER.md` for safety information.
 
 ## Randomized IDs
 MAC, serial and machine serial are randomized on first boot by `/etc/init.d/S01random_identifiers`.  

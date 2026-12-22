@@ -50,7 +50,6 @@ mv /etc/init.d/S45ifplugd /etc/init.d/disabled.S45ifplugd
 mv /usr/lib/libalibabacloud-oss-cpp-sdk.so /usr/lib/libalibabacloud-oss-cpp-sdk.so.old
 mv /usr/lib/libai_capture.so /usr/lib/libai_capture.so.old
 mv /usr/lib/libai_engine.so /usr/lib/libai_engine.so.old
-mv /usr/lib/libalibabacloud-oss-cpp-sdk.so /usr/lib/libalibabacloud-oss-cpp-sdk.so.old
 
 ### Add alias to ll and la
 grep -qxF "alias ll='ls -lp'" /etc/profile || echo "alias ll='ls -lp'" | tee -a /etc/profile
