@@ -3,18 +3,11 @@ This directory contains firmware backups for used MCUs.
 Normally firmware is available in klipper directory on the filesystem, but they don't contain the bootloader.  
 
 # Disclaimer
-If you decided to dump the firmware, then you might have some experience with tinkering, but I'll reiterate.
+Apart from the main one, this is important.
 
-1. You are liable for what you do with your machine,
-2. This guide is provided AS-IS,
-3. Works on my end,
-4. Information may be incomplete,
-5. Back up important files,
-6. Watch out for burns, resin fumes and small electronic components,
-7. **DON'T TRUST ME BLINDLY. I'M A STRANGER ON THE INTERNET**
-8. **DOUBLE CHECK WHAT I SAY WITH WHAT YOU SEE**
+For some reason, FW shipped in the firmware **is different from the one flashed onto mcus**. Despite having the same "version" in the firmware, they are different.  
 
-Also my bed firmware may be corrupted. Please take that one with a pinch of salt.  
+**DO NOT TRIGGER THE UPDATE MANUALLY. CREATE A FULL FLASH COPY BEFOREHAND**.
 
 ## Obtaining your own firmware
 Thanks to open source community it's relatively easy to do it.
