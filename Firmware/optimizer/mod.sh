@@ -45,6 +45,7 @@ killall log_main
 mv /etc/init.d/S97webrtc /etc/init.d/disabled.S97webrtc
 mv /etc/init.d/S70cx_ai_middleware /etc/init.d/disabled.S70cx_ai_middleware
 mv /etc/init.d/S45ifplugd /etc/init.d/disabled.S45ifplugd
+mv /etc/init.d/S13mcu_update /etc/init.d/disabled.S13mcu_update
 
 ### Disable unwanted kernel modules
 mv /usr/lib/libalibabacloud-oss-cpp-sdk.so /usr/lib/libalibabacloud-oss-cpp-sdk.so.old

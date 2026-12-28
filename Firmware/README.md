@@ -22,7 +22,10 @@ Features:
 8. Skip initial configuration
 9. Add emergency factory reset (by @psycho-neon)
 10. Add automatic root agreement (by @psycho-neon)
-11. Spoof random MAC, SN and Machine SN to system services. Please note this is not permanent and the results may be inconsistent. Network interface MAC is unaffected.
+11. Spoof random MAC, SN and Machine SN to system services.  
+This will create semi-private mDNS broadcast service.  
+Please note this is not permanent and the results may be inconsistent. Network interface MAC is unaffected.
+12. Disable `mcu_update` due to obsolete firmware on FS
 
 #### Usage
 For the best result, perform unbricking procedure and update with offline OTA image to the latest version.  
