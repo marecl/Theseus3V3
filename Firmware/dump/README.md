@@ -9,6 +9,8 @@ For some reason, FW shipped in the firmware **is different from the one flashed 
 
 **DO NOT TRIGGER THE UPDATE MANUALLY. CREATE A FULL FLASH COPY BEFOREHAND**.
 
+Full dumps are not shared because I have no idea if mine are correct. Yes, I've triggered the update. No, I don't have spares.
+
 ## Obtaining your own firmware
 Thanks to open source community it's relatively easy to do it.
 
@@ -52,3 +54,12 @@ After OpenOCD server starts, launch a new terminal instance and (preferably) run
 `flash read_bank 0 [file]`  
 
 Read will take 10-15 seconds. As always, several reads are recommended.
+
+### Troubleshooting
+
+Sometimes openOCD can throw `cannot read IDR`.  
+
+1. Check wiring (data/clock)
+2. Connect `nRST` to ground
+
+I haven't had success with picoprobe apparent *reset* pin.

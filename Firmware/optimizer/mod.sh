@@ -22,16 +22,16 @@ mv /usr/bin/web-server /usr/bin/web-server.old
 # Moved to "user" folder in case we create a bare-minimum user
 mkdir /usr/data/home
 mkdir /usr/data/home/user
-echo Moving klipper...
+# echo Moving klipper...
 mv /usr/share/klipper /usr/data/home/user/klipper
 mv /usr/share/klippy-env /usr/data/home/user/klippy-env
-echo Moving moonraker...
-mv /usr/share/moonraker /usr/data/home/user/moonraker
-mv /usr/share/moonraker-env /usr/data/home/user/moonraker-env
+# echo Moving moonraker...
+# mv /usr/share/moonraker /usr/data/home/user/moonraker
+# mv /usr/share/moonraker-env /usr/data/home/user/moonraker-env
 ln -s /usr/data/home/user/klipper /usr/share/klipper
 ln -s /usr/data/home/user/klippy-env /usr/share/klippy-env
-ln -s /usr/data/home/user/moonraker /usr/share/moonraker
-ln -s /usr/data/home/user/moonraker-env /usr/share/moonraker-env
+# ln -s /usr/data/home/user/moonraker /usr/share/moonraker
+# ln -s /usr/data/home/user/moonraker-env /usr/share/moonraker-env
 
 ### Disable logging
 # mv /usr/bin/report.sh /usr/bin/report.sh.old

@@ -105,7 +105,7 @@ ISA: mips1, mips2, mips32r2
 | :--------- | ---------: | ------: | ------: | -----: | ------: | ---------: | ----------: | --------------------: | -------------------------: |
 | `mcu`      | GD32F303XE |    RET6 |  LQFP64 | 120MHz |    8MHz | 256/256/64 |      0x3000 | USART1<br>`PA2`/`PA3` |             `PC7`<br>`PB0` |
 | `nozzle`   | GD32F303XB |    CBT6 |  LQFP48 | 120MHz |    8MHz |   128/0/32 |      0x3000 | USART1<br>`PA2`/`PA3` | `!PB5`<br>`!PB6`<br>`!PB7` |
-| `leveling` | GD32F303XB |    CBT6 |  LQFP48 | 120MHz |    8MHz |   128/0/32 |      0x3000 | USART1<br>`PA2`/`PA3` | `!PB5`<br>`!PB6`<br>`!PB7` |
+| `leveling` | GD32F303XB |    CBT6 |  LQFP48 | 120MHz |    8MHz |   128/0/32 |      0x3000 | USART1<br>`PA2`/`PA3` |                   [`none`] |
 
 ## Unpopulated headers
 
